@@ -5,6 +5,7 @@ Code examples for the book *Mastering Embabel* (Apress) by Ashish Choudhary.
 | Chapter | Project | What it shows |
 |---|---|---|
 | 1 | [`chapter-01/hello-agent`](chapter-01/hello-agent) | A minimal Embabel agent with one action, called over HTTP |
+| 2 | [`chapter-02`](chapter-02) | The figures from the chapter. There is no code to run |
 
 ## Requirements
 
